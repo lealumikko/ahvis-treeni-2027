@@ -1,0 +1,634 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bird id by Lea</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f5f1;
+            color: #26352b;
+            margin: 0;
+            padding: 30px 15px;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 14px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 0;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 19px;
+        }
+
+        .intro {
+            text-align: center;
+            color: #657168;
+            margin-bottom: 30px;
+        }
+
+        .question-number {
+            text-align: center;
+            color: #657168;
+            margin-bottom: 15px;
+        }
+
+        .mode-selection {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .mode-button {
+            padding: 12px 18px;
+            margin: 5px;
+            border: 1px solid #cbd4ca;
+            border-radius: 8px;
+            background: white;
+            color: #26352b;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .mode-button:hover:not(:disabled),
+        .mode-button.active {
+            background: #526f55;
+            color: white;
+            border-color: #526f55;
+        }
+
+        .mode-button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .audio-section {
+            background: #f3f5f1;
+            padding: 22px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        audio {
+            width: 100%;
+            margin-top: 12px;
+        }
+
+        .instruction {
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        #answers {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .answer-button {
+            padding: 15px 10px;
+            border: 1px solid #cbd4ca;
+            border-radius: 8px;
+            background: white;
+            cursor: pointer;
+            font-size: 15px;
+            min-height: 65px;
+        }
+
+        .answer-button:hover:not(:disabled) {
+            background: #edf2eb;
+            border-color: #607d63;
+        }
+
+        .answer-button.selected {
+            border: 2px solid #526f55;
+            background: #edf2eb;
+        }
+
+        .answer-button.correct {
+            background: #dceedd;
+            border-color: #47834b;
+        }
+
+        .answer-button.incorrect {
+            background: #f8e1df;
+            border-color: #bd5b52;
+        }
+
+        .answer-button:disabled {
+            cursor: default;
+            color: #26352b;
+        }
+
+        .main-button {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            margin-top: 22px;
+            border: none;
+            border-radius: 8px;
+            background: #526f55;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .main-button:hover:not(:disabled) {
+            background: #3e5941;
+        }
+
+        .main-button:disabled {
+            background: #aab5aa;
+            cursor: not-allowed;
+        }
+
+        #feedback {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            display: none;
+            line-height: 1.5;
+        }
+
+        #feedback.correct-feedback {
+            display: block;
+            background: #e7f2e7;
+        }
+
+        #feedback.incorrect-feedback {
+            display: block;
+            background: #f8e9e7;
+        }
+
+        #credit {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #657168;
+            line-height: 1.6;
+        }
+
+        #credit a {
+            color: #526f55;
+        }
+
+        #status {
+            text-align: center;
+            color: #657168;
+            margin-top: 20px;
+            line-height: 1.5;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 20px;
+            }
+
+            #answers {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>bird id by Lea</h1>
+
+    <p class="intro">
+        AHVIS treeni
+    </p>
+
+    <div class="mode-selection">
+        <h2>quiz mode</h2>
+
+        <button class="mode-button" data-mode="song" disabled>
+            Songs
+        </button>
+
+        <button class="mode-button" data-mode="call" disabled>
+            Calls
+        </button>
+
+        <button class="mode-button" data-mode="all" disabled>
+            All sounds
+        </button>
+    </div>
+
+    <p class="question-number" id="question-number"></p>
+
+    <div class="audio-section">
+        <p class="instruction">listen</p>
+
+        <audio id="audio" controls preload="none">
+            Your browser does not support audio playback.
+        </audio>
+    </div>
+
+    <p class="instruction">?</p>
+
+    <div id="answers"></div>
+
+    <button class="main-button" id="submit-button" disabled>
+        Submit answer
+    </button>
+
+    <div id="feedback"></div>
+
+    <div id="credit"></div>
+
+    <button class="main-button" id="next-button" hidden>
+        Next question
+    </button>
+
+    <p id="status">Loading bird data...</p>
+
+</div>
+
+<script>
+    // Page elements
+    const audio = document.getElementById("audio");
+    const answersContainer = document.getElementById("answers");
+    const submitButton = document.getElementById("submit-button");
+    const nextButton = document.getElementById("next-button");
+    const feedback = document.getElementById("feedback");
+    const credit = document.getElementById("credit");
+    const questionNumber = document.getElementById("question-number");
+    const status = document.getElementById("status");
+    const modeButtons = document.querySelectorAll(".mode-button");
+
+    // Quiz variables
+    let selectedMode = null;
+    let species = [];
+    let currentQuestion = null;
+    let currentRecording = null;
+    let selectedAnswer = null;
+    let questionCount = 0;
+    let speciesPool = [];
+
+    // Shuffle an array
+    function shuffle(array) {
+        const shuffled = [...array];
+
+        for (let i = shuffled.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+        }
+
+        return shuffled;
+    }
+
+    // Get recordings that match the selected quiz mode
+    function getEligibleRecordings(bird) {
+        if (!bird || !Array.isArray(bird.recordings)) {
+            return [];
+        }
+
+        if (selectedMode === "all") {
+            return bird.recordings;
+        }
+
+        return bird.recordings.filter(recording => {
+            // First check the sound_categories field
+            if (Array.isArray(recording.sound_categories)) {
+                if (recording.sound_categories.includes(selectedMode)) {
+                    return true;
+                }
+            }
+
+            // Fallback: check the recording type
+            const type = (recording.type || "").toLowerCase();
+
+            if (selectedMode === "song") {
+                return /\bsong\b/.test(type);
+            }
+
+            if (selectedMode === "call") {
+                return /\bcall\b/.test(type);
+            }
+
+            return false;
+        });
+    }
+
+    // Get all species with recordings in the selected mode
+    function getEligibleSpecies() {
+        return species.filter(bird =>
+            getEligibleRecordings(bird).length > 0
+        );
+    }
+
+    // Get the next species without repeating until the pool is empty
+    function getNextSpecies() {
+        if (speciesPool.length === 0) {
+            speciesPool = shuffle(getEligibleSpecies());
+        }
+
+        return speciesPool.pop();
+    }
+
+    // Start the quiz in the selected mode
+    function startQuiz(mode) {
+        selectedMode = mode;
+
+        const eligibleSpecies = getEligibleSpecies();
+
+        // Check that at least four species are available
+        if (eligibleSpecies.length < 4) {
+            status.textContent =
+                "There are only " + eligibleSpecies.length +
+                " species with recordings in this mode. " +
+                "At least four are needed. Try another mode.";
+
+            return;
+        }
+
+        // Reset the quiz
+        questionCount = 0;
+        speciesPool = [];
+        selectedAnswer = null;
+
+        // Update active mode button
+        modeButtons.forEach(button => {
+            button.classList.toggle(
+                "active",
+                button.dataset.mode === mode
+            );
+        });
+
+        status.textContent = "";
+
+        newQuestion();
+    }
+
+    // Start a new question
+    function newQuestion() {
+        selectedAnswer = null;
+        feedback.className = "";
+        feedback.textContent = "";
+        feedback.style.display = "none";
+        credit.replaceChildren();
+
+        nextButton.hidden = true;
+        submitButton.disabled = true;
+        submitButton.hidden = false;
+
+        answersContainer.replaceChildren();
+
+        audio.pause();
+        audio.removeAttribute("src");
+        audio.load();
+
+        questionCount++;
+
+        currentQuestion = getNextSpecies();
+
+        if (!currentQuestion) {
+            status.textContent =
+                "No species are available in this quiz mode.";
+            return;
+        }
+
+        // Select a recording for the current mode
+        const eligibleRecordings =
+            getEligibleRecordings(currentQuestion);
+
+        currentRecording = eligibleRecordings[
+            Math.floor(Math.random() * eligibleRecordings.length)
+        ];
+
+        audio.src = currentRecording.audio_url;
+        audio.load();
+
+        questionNumber.textContent =
+            "Question " + questionCount;
+
+        // Find other species with recordings in this mode
+        const availableSpecies = getEligibleSpecies();
+
+        // First, find species from the same family
+        let candidates = availableSpecies.filter(s =>
+            s.scientific_name !== currentQuestion.scientific_name &&
+            currentQuestion.family &&
+            s.family === currentQuestion.family
+        );
+
+        // Add species from the same order if needed
+        if (candidates.length < 3 && currentQuestion.order) {
+            const sameOrder = availableSpecies.filter(s =>
+                s.scientific_name !== currentQuestion.scientific_name &&
+                s.order === currentQuestion.order &&
+                !candidates.some(c =>
+                    c.scientific_name === s.scientific_name
+                )
+            );
+
+            candidates = [...candidates, ...sameOrder];
+        }
+
+        // If needed, use other available species
+        if (candidates.length < 3) {
+            const remaining = availableSpecies.filter(s =>
+                s.scientific_name !== currentQuestion.scientific_name &&
+                !candidates.some(c =>
+                    c.scientific_name === s.scientific_name
+                )
+            );
+
+            candidates = [...candidates, ...remaining];
+        }
+
+        // Select exactly three alternatives
+        const otherSpecies = shuffle(candidates).slice(0, 3);
+
+        // Add the correct species and shuffle all four choices
+        const choices = shuffle([
+            currentQuestion,
+            ...otherSpecies
+        ]);
+
+        choices.forEach(choice => {
+            const button = document.createElement("button");
+
+            button.className = "answer-button";
+            button.textContent =
+    `${choice.english_name} (${choice.scientific_name})`;
+            button.addEventListener("click", () => {
+                if (submitButton.disabled) return;
+
+                selectedAnswer = choice;
+
+                document.querySelectorAll(".answer-button").forEach(btn => {
+                    btn.classList.remove("selected");
+                });
+
+                button.classList.add("selected");
+            });
+
+            answersContainer.appendChild(button);
+        });
+
+        submitButton.disabled = false;
+    }
+
+    // Check the selected answer
+    function checkAnswer() {
+        if (!selectedAnswer) {
+            status.textContent = "Please select an answer first.";
+            return;
+        }
+
+        status.textContent = "";
+
+        const correct =
+            selectedAnswer.scientific_name ===
+            currentQuestion.scientific_name;
+
+        const buttons =
+            document.querySelectorAll(".answer-button");
+
+        buttons.forEach(button => {
+            button.disabled = true;
+
+            if (button.textContent === currentQuestion.english_name) {
+                button.classList.add("correct");
+            } else if (
+                button.textContent === selectedAnswer.english_name
+            ) {
+                button.classList.add("incorrect");
+            }
+        });
+
+        if (correct) {
+            feedback.textContent =
+                "Correct. " +
+                currentQuestion.english_name +
+                " (" + currentQuestion.scientific_name + ").";
+
+            feedback.className = "correct-feedback";
+        } else {
+            feedback.textContent =
+                "Wrong. Correct " +
+                currentQuestion.english_name +
+                " (" + currentQuestion.scientific_name + ").";
+
+            feedback.className = "incorrect-feedback";
+        }
+
+        feedback.style.display = "block";
+
+        // Display recording information and attribution
+        const recording = currentRecording;
+
+        credit.replaceChildren();
+
+        const details = document.createElement("p");
+
+        details.textContent =
+            "Recording by " + recording.recordist + ". " +
+            "Quality: " + recording.quality + ". " +
+            "Type: " + recording.type + ".";
+
+        const sourceLink = document.createElement("a");
+
+        sourceLink.href = recording.recording_url;
+        sourceLink.target = "_blank";
+        sourceLink.rel = "noopener noreferrer";
+        sourceLink.textContent = "View recording on Xeno-canto";
+
+        const licenseLink = document.createElement("a");
+
+        licenseLink.href = recording.license;
+        licenseLink.target = "_blank";
+        licenseLink.rel = "noopener noreferrer";
+        licenseLink.textContent = "Recording licence";
+
+        credit.append(
+            details,
+            sourceLink,
+            document.createTextNode(" | "),
+            licenseLink
+        );
+
+        submitButton.hidden = true;
+        nextButton.hidden = false;
+    }
+
+    // Button event listeners
+    submitButton.addEventListener("click", checkAnswer);
+
+    nextButton.addEventListener("click", newQuestion);
+
+    modeButtons.forEach(button => {
+        button.addEventListener("click", () => {
+            startQuiz(button.dataset.mode);
+        });
+    });
+
+    // Load the bird data when the page opens
+    async function loadQuizData() {
+        try {
+            const response = await fetch(
+                "./data/birds_with_taxonomy.json"
+            );
+
+            if (!response.ok) {
+                throw new Error("Could not load the bird data.");
+            }
+
+            const data = await response.json();
+
+            // Only include species with recordings
+            species = data.filter(bird =>
+                Array.isArray(bird.recordings) &&
+                bird.recordings.length > 0
+            );
+
+            if (species.length < 4) {
+                throw new Error(
+                    "Not enough species with recordings."
+                );
+            }
+
+            // Enable mode buttons only after data has loaded
+            modeButtons.forEach(button => {
+                button.disabled = false;
+            });
+
+            status.textContent =
+                "Bird data loaded! Choose a quiz mode to begin.";
+
+        } catch (error) {
+            questionNumber.textContent =
+                "Something went wrong";
+
+            status.textContent =
+                "Could not load the quiz data. " +
+                "Make sure the local web server is running from " +
+                "the project folder. " +
+                error.message;
+        }
+    }
+
+    // Load data once. The user starts the quiz by choosing a mode.
+    loadQuizData();
+
+</script>
+
+</body>
+</html>
