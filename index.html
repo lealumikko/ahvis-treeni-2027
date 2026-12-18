@@ -254,25 +254,25 @@
 
 <div class="container">
 
-    <h1>bird id by Lea</h1>
+    <h1>Ahvis treeni 2027</h1>
 
     <p class="intro">
-        AHVIS treeni
+        tietäjät tietää ;)
     </p>
 
     <div class="mode-selection" id="mode-selection">
         <h2>quiz mode</h2>
 
         <button class="mode-button" data-mode="song" disabled>
-            Songs
+            songs
         </button>
 
         <button class="mode-button" data-mode="call" disabled>
-            Calls
+            calls
         </button>
 
         <button class="mode-button" data-mode="all" disabled>
-            All sounds
+            all
         </button>
     </div>
 
@@ -301,7 +301,7 @@
         <div id="answers"></div>
 
         <button class="main-button" id="submit-button" disabled>
-            Submit answer
+            answer
         </button>
 
         <div id="feedback"></div>
@@ -315,9 +315,9 @@
     </div>
 
     <div id="results">
-        <h2>Quiz completed!</h2>
+        <h2>Quiz completed</h2>
 
-        <p>Your final score:</p>
+        <p>Score:</p>
 
         <div class="final-score" id="final-score"></div>
 
@@ -451,7 +451,7 @@
             status.textContent =
                 "Only " + eligibleSpecies.length +
                 " species have recordings in this mode. " +
-                "At least 30 are needed for a 30-question quiz. " +
+                "min 30 needed for quiz " +
                 "Try another mode.";
 
             return;
@@ -641,14 +641,14 @@
             score += POINTS_PER_CORRECT_ANSWER;
 
             feedback.textContent =
-                "Correct! " +
+                "Correct :) " +
                 currentQuestion.english_name +
                 " (" + currentQuestion.scientific_name + ").";
 
             feedback.className = "correct-feedback";
         } else {
             feedback.textContent =
-                "Wrong. The correct answer is " +
+                "Wrong :( Correct answer " +
                 currentQuestion.english_name +
                 " (" + currentQuestion.scientific_name + ").";
 
@@ -726,19 +726,19 @@
 
         if (percentage === 100) {
             resultMessage.textContent =
-                "Perfect score! Incredible bird knowledge!";
+                "100% Oikea lintuinfluensseri";
         } else if (percentage >= 80) {
             resultMessage.textContent =
-                "Excellent work! You know your bird sounds very well.";
+                "Erinomaista työtä!";
         } else if (percentage >= 60) {
             resultMessage.textContent =
-                "Good job! Keep practising those bird sounds.";
+                "Hyvää työtä! ";
         } else if (percentage >= 40) {
             resultMessage.textContent =
-                "Not bad! There is always more to learn.";
+                "Ihan ok. Vielä pitää opiskella ;).";
         } else {
             resultMessage.textContent =
-                "Keep listening and practising. You'll get there!";
+                "Treeniä tarvitaan lisää";
         }
 
         status.textContent = "";
@@ -799,7 +799,7 @@
             });
 
             status.textContent =
-                "Bird data loaded! Choose a quiz mode to begin.";
+                "Data ok. choose quiz mode.";
 
         } catch (error) {
             questionNumber.textContent =
