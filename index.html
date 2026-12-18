@@ -9,7 +9,7 @@
     <style>
         body {
             font-family: Arial, sans-serif;
-            background: #f3f5f1;
+            background: #D5FFD1;
             color: #26352b;
             margin: 0;
             padding: 30px 15px;
@@ -18,7 +18,7 @@
         .container {
             max-width: 650px;
             margin: 0 auto;
-            background: #D5FFD1;
+            background: white;
             padding: 30px;
             border-radius: 14px;
             box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
@@ -44,6 +44,29 @@
             text-align: center;
             color: #657168;
             margin-bottom: 15px;
+        }
+
+        .score-display {
+            text-align: center;
+            font-weight: bold;
+            color: #526f55;
+            margin-bottom: 15px;
+        }
+
+        .progress-container {
+            width: 100%;
+            height: 9px;
+            background: #e6ebe4;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 22px;
+        }
+
+        .progress-bar {
+            height: 100%;
+            width: 0%;
+            background: #526f55;
+            transition: width 0.3s ease;
         }
 
         .mode-selection {
@@ -192,6 +215,29 @@
             line-height: 1.5;
         }
 
+        #results {
+            display: none;
+            text-align: center;
+            padding: 25px 10px;
+            line-height: 1.6;
+        }
+
+        #results h2 {
+            font-size: 25px;
+        }
+
+        .final-score {
+            font-size: 42px;
+            font-weight: bold;
+            color: #526f55;
+            margin: 20px 0 5px;
+        }
+
+        .final-percentage {
+            font-size: 20px;
+            color: #657168;
+        }
+
         @media (max-width: 480px) {
             .container {
                 padding: 20px;
@@ -214,7 +260,7 @@
         AHVIS treeni
     </p>
 
-    <div class="mode-selection">
+    <div class="mode-selection" id="mode-selection">
         <h2>quiz mode</h2>
 
         <button class="mode-button" data-mode="song" disabled>
@@ -230,37 +276,69 @@
         </button>
     </div>
 
-    <p class="question-number" id="question-number"></p>
+    <div id="quiz-area">
 
-    <div class="audio-section">
-        <p class="instruction">listen</p>
+        <p class="question-number" id="question-number"></p>
 
-        <audio id="audio" controls preload="none">
-            Your browser does not support audio playback.
-        </audio>
+        <div class="score-display" id="score-display">
+            Score: 0 / 30
+        </div>
+
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+
+        <div class="audio-section">
+            <p class="instruction">listen</p>
+
+            <audio id="audio" controls preload="none">
+                Your browser does not support audio playback.
+            </audio>
+        </div>
+
+        <p class="instruction">?</p>
+
+        <div id="answers"></div>
+
+        <button class="main-button" id="submit-button" disabled>
+            Submit answer
+        </button>
+
+        <div id="feedback"></div>
+
+        <div id="credit"></div>
+
+        <button class="main-button" id="next-button" hidden>
+            Next question
+        </button>
+
     </div>
 
-    <p class="instruction">?</p>
+    <div id="results">
+        <h2>Quiz completed!</h2>
 
-    <div id="answers"></div>
+        <p>Your final score:</p>
 
-    <button class="main-button" id="submit-button" disabled>
-        Submit answer
-    </button>
+        <div class="final-score" id="final-score"></div>
 
-    <div id="feedback"></div>
+        <div class="final-percentage" id="final-percentage"></div>
 
-    <div id="credit"></div>
+        <p id="result-message"></p>
 
-    <button class="main-button" id="next-button" hidden>
-        Next question
-    </button>
+        <button class="main-button" id="restart-button">
+            Play again
+        </button>
+    </div>
 
     <p id="status">Loading bird data...</p>
 
 </div>
 
 <script>
+    // Quiz settings
+    const TOTAL_QUESTIONS = 30;
+    const POINTS_PER_CORRECT_ANSWER = 1;
+
     // Page elements
     const audio = document.getElementById("audio");
     const answersContainer = document.getElementById("answers");
@@ -271,6 +349,15 @@
     const questionNumber = document.getElementById("question-number");
     const status = document.getElementById("status");
     const modeButtons = document.querySelectorAll(".mode-button");
+    const scoreDisplay = document.getElementById("score-display");
+    const progressBar = document.getElementById("progress-bar");
+    const results = document.getElementById("results");
+    const quizArea = document.getElementById("quiz-area");
+    const modeSelection = document.getElementById("mode-selection");
+    const finalScore = document.getElementById("final-score");
+    const finalPercentage = document.getElementById("final-percentage");
+    const resultMessage = document.getElementById("result-message");
+    const restartButton = document.getElementById("restart-button");
 
     // Quiz variables
     let selectedMode = null;
@@ -279,7 +366,9 @@
     let currentRecording = null;
     let selectedAnswer = null;
     let questionCount = 0;
+    let score = 0;
     let speciesPool = [];
+    let quizFinished = false;
 
     // Shuffle an array
     function shuffle(array) {
@@ -304,14 +393,12 @@
         }
 
         return bird.recordings.filter(recording => {
-            // First check the sound_categories field
             if (Array.isArray(recording.sound_categories)) {
                 if (recording.sound_categories.includes(selectedMode)) {
                     return true;
                 }
             }
 
-            // Fallback: check the recording type
             const type = (recording.type || "").toLowerCase();
 
             if (selectedMode === "song") {
@@ -333,7 +420,7 @@
         );
     }
 
-    // Get the next species without repeating until the pool is empty
+    // Get the next species without repeating
     function getNextSpecies() {
         if (speciesPool.length === 0) {
             speciesPool = shuffle(getEligibleSpecies());
@@ -342,26 +429,40 @@
         return speciesPool.pop();
     }
 
+    // Update the score and progress display
+    function updateProgress() {
+        scoreDisplay.textContent =
+            "Score: " + score + " / " + TOTAL_QUESTIONS;
+
+        questionNumber.textContent =
+            "Question " + questionCount + " of " + TOTAL_QUESTIONS;
+
+        progressBar.style.width =
+            (questionCount / TOTAL_QUESTIONS * 100) + "%";
+    }
+
     // Start the quiz in the selected mode
     function startQuiz(mode) {
         selectedMode = mode;
 
         const eligibleSpecies = getEligibleSpecies();
 
-        // Check that at least four species are available
-        if (eligibleSpecies.length < 4) {
+        if (eligibleSpecies.length < TOTAL_QUESTIONS) {
             status.textContent =
-                "There are only " + eligibleSpecies.length +
-                " species with recordings in this mode. " +
-                "At least four are needed. Try another mode.";
+                "Only " + eligibleSpecies.length +
+                " species have recordings in this mode. " +
+                "At least 30 are needed for a 30-question quiz. " +
+                "Try another mode.";
 
             return;
         }
 
         // Reset the quiz
         questionCount = 0;
-        speciesPool = [];
+        score = 0;
+        speciesPool = shuffle(eligibleSpecies);
         selectedAnswer = null;
+        quizFinished = false;
 
         // Update active mode button
         modeButtons.forEach(button => {
@@ -371,6 +472,14 @@
             );
         });
 
+        // Reset the display
+        quizArea.style.display = "block";
+        results.style.display = "none";
+        modeSelection.style.display = "block";
+
+        scoreDisplay.textContent = "Score: 0 / 30";
+        progressBar.style.width = "0%";
+
         status.textContent = "";
 
         newQuestion();
@@ -378,10 +487,14 @@
 
     // Start a new question
     function newQuestion() {
+        if (quizFinished) return;
+
         selectedAnswer = null;
+
         feedback.className = "";
         feedback.textContent = "";
         feedback.style.display = "none";
+
         credit.replaceChildren();
 
         nextButton.hidden = true;
@@ -400,7 +513,7 @@
 
         if (!currentQuestion) {
             status.textContent =
-                "No species are available in this quiz mode.";
+                "No more species are available.";
             return;
         }
 
@@ -415,8 +528,7 @@
         audio.src = currentRecording.audio_url;
         audio.load();
 
-        questionNumber.textContent =
-            "Question " + questionCount;
+        updateProgress();
 
         // Find other species with recordings in this mode
         const availableSpecies = getEligibleSpecies();
@@ -466,10 +578,15 @@
             const button = document.createElement("button");
 
             button.className = "answer-button";
+
             button.textContent =
-    `${choice.english_name} (${choice.scientific_name})`;
+                `${choice.english_name} (${choice.scientific_name})`;
+
+            // Store the scientific name for reliable answer checking
+            button.dataset.scientificName = choice.scientific_name;
+
             button.addEventListener("click", () => {
-                if (submitButton.disabled) return;
+                if (submitButton.disabled || quizFinished) return;
 
                 selectedAnswer = choice;
 
@@ -488,8 +605,10 @@
 
     // Check the selected answer
     function checkAnswer() {
-        if (!selectedAnswer) {
-            status.textContent = "Please select an answer first.";
+        if (!selectedAnswer || quizFinished) {
+            if (!selectedAnswer) {
+                status.textContent = "Please select an answer first.";
+            }
             return;
         }
 
@@ -505,25 +624,31 @@
         buttons.forEach(button => {
             button.disabled = true;
 
-            if (button.textContent === currentQuestion.english_name) {
+            if (
+                button.dataset.scientificName ===
+                currentQuestion.scientific_name
+            ) {
                 button.classList.add("correct");
             } else if (
-                button.textContent === selectedAnswer.english_name
+                button.dataset.scientificName ===
+                selectedAnswer.scientific_name
             ) {
                 button.classList.add("incorrect");
             }
         });
 
         if (correct) {
+            score += POINTS_PER_CORRECT_ANSWER;
+
             feedback.textContent =
-                "Correct. " +
+                "Correct! " +
                 currentQuestion.english_name +
                 " (" + currentQuestion.scientific_name + ").";
 
             feedback.className = "correct-feedback";
         } else {
             feedback.textContent =
-                "Wrong. Correct " +
+                "Wrong. The correct answer is " +
                 currentQuestion.english_name +
                 " (" + currentQuestion.scientific_name + ").";
 
@@ -531,6 +656,10 @@
         }
 
         feedback.style.display = "block";
+
+        // Update score
+        scoreDisplay.textContent =
+            "Score: " + score + " / " + TOTAL_QUESTIONS;
 
         // Display recording information and attribution
         const recording = currentRecording;
@@ -567,17 +696,76 @@
 
         submitButton.hidden = true;
         nextButton.hidden = false;
+
+        // Change the final button on question 30
+        if (questionCount === TOTAL_QUESTIONS) {
+            nextButton.textContent = "See final results";
+        } else {
+            nextButton.textContent = "Next question";
+        }
+    }
+
+    // Finish the quiz and display results
+    function finishQuiz() {
+        quizFinished = true;
+
+        audio.pause();
+
+        quizArea.style.display = "none";
+        results.style.display = "block";
+
+        const percentage = Math.round(
+            (score / TOTAL_QUESTIONS) * 100
+        );
+
+        finalScore.textContent =
+            score + " / " + TOTAL_QUESTIONS;
+
+        finalPercentage.textContent =
+            percentage + "% correct";
+
+        if (percentage === 100) {
+            resultMessage.textContent =
+                "Perfect score! Incredible bird knowledge!";
+        } else if (percentage >= 80) {
+            resultMessage.textContent =
+                "Excellent work! You know your bird sounds very well.";
+        } else if (percentage >= 60) {
+            resultMessage.textContent =
+                "Good job! Keep practising those bird sounds.";
+        } else if (percentage >= 40) {
+            resultMessage.textContent =
+                "Not bad! There is always more to learn.";
+        } else {
+            resultMessage.textContent =
+                "Keep listening and practising. You'll get there!";
+        }
+
+        status.textContent = "";
+    }
+
+    // Move to the next question or show results
+    function goToNextQuestion() {
+        if (questionCount === TOTAL_QUESTIONS) {
+            finishQuiz();
+        } else {
+            newQuestion();
+        }
     }
 
     // Button event listeners
     submitButton.addEventListener("click", checkAnswer);
 
-    nextButton.addEventListener("click", newQuestion);
+    nextButton.addEventListener("click", goToNextQuestion);
 
     modeButtons.forEach(button => {
         button.addEventListener("click", () => {
             startQuiz(button.dataset.mode);
         });
+    });
+
+    restartButton.addEventListener("click", () => {
+        startQuiz(selectedMode);
     });
 
     // Load the bird data when the page opens
@@ -599,9 +787,9 @@
                 bird.recordings.length > 0
             );
 
-            if (species.length < 4) {
+            if (species.length < TOTAL_QUESTIONS) {
                 throw new Error(
-                    "Not enough species with recordings."
+                    "Not enough species with recordings for a 30-question quiz."
                 );
             }
 
@@ -619,13 +807,13 @@
 
             status.textContent =
                 "Could not load the quiz data. " +
-                "Make sure the local web server is running from " +
-                "the project folder. " +
+                "Check that birds_with_taxonomy.json is inside " +
+                "the data folder in your GitHub repository. " +
                 error.message;
         }
     }
 
-    // Load data once. The user starts the quiz by choosing a mode.
+    // Load data once. The user starts by choosing a mode.
     loadQuizData();
 
 </script>
