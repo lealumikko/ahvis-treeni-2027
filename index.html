@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AHVIS TREENI 2027</title>
+    <title>ahvis treeni 2027</title>
 
     <style>
         body {
             font-family: Arial, sans-serif;
-            background: #D5FFD1;
+            background: #DBFFD1;
             color: #26352b;
             margin: 0;
             padding: 30px 15px;
@@ -44,29 +44,6 @@
             text-align: center;
             color: #657168;
             margin-bottom: 15px;
-        }
-
-        .score-display {
-            text-align: center;
-            font-weight: bold;
-            color: #526f55;
-            margin-bottom: 15px;
-        }
-
-        .progress-container {
-            width: 100%;
-            height: 9px;
-            background: #e6ebe4;
-            border-radius: 10px;
-            overflow: hidden;
-            margin-bottom: 22px;
-        }
-
-        .progress-bar {
-            height: 100%;
-            width: 0%;
-            background: #526f55;
-            transition: width 0.3s ease;
         }
 
         .mode-selection {
@@ -129,6 +106,7 @@
             cursor: pointer;
             font-size: 15px;
             min-height: 65px;
+            line-height: 1.5;
         }
 
         .answer-button:hover:not(:disabled) {
@@ -215,29 +193,6 @@
             line-height: 1.5;
         }
 
-        #results {
-            display: none;
-            text-align: center;
-            padding: 25px 10px;
-            line-height: 1.6;
-        }
-
-        #results h2 {
-            font-size: 25px;
-        }
-
-        .final-score {
-            font-size: 42px;
-            font-weight: bold;
-            color: #526f55;
-            margin: 20px 0 5px;
-        }
-
-        .final-percentage {
-            font-size: 20px;
-            color: #657168;
-        }
-
         @media (max-width: 480px) {
             .container {
                 padding: 20px;
@@ -254,14 +209,14 @@
 
 <div class="container">
 
-    <h1>Ahvis treeni 2027</h1>
+    <h1>bird id by Lea</h1>
 
     <p class="intro">
         tietäjät tietää ;)
     </p>
 
-    <div class="mode-selection" id="mode-selection">
-        <h2>quiz mode</h2>
+    <div class="mode-selection">
+        <h2>mode</h2>
 
         <button class="mode-button" data-mode="song" disabled>
             songs
@@ -276,69 +231,37 @@
         </button>
     </div>
 
-    <div id="quiz-area">
+    <p class="question-number" id="question-number"></p>
 
-        <p class="question-number" id="question-number"></p>
+    <div class="audio-section">
+        <p class="instruction">listen</p>
 
-        <div class="score-display" id="score-display">
-            Score: 0 / 30
-        </div>
-
-        <div class="progress-container">
-            <div class="progress-bar" id="progress-bar"></div>
-        </div>
-
-        <div class="audio-section">
-            <p class="instruction">listen</p>
-
-            <audio id="audio" controls preload="none">
-                Your browser does not support audio playback.
-            </audio>
-        </div>
-
-        <p class="instruction">?</p>
-
-        <div id="answers"></div>
-
-        <button class="main-button" id="submit-button" disabled>
-            answer
-        </button>
-
-        <div id="feedback"></div>
-
-        <div id="credit"></div>
-
-        <button class="main-button" id="next-button" hidden>
-            next question
-        </button>
-
+        <audio id="audio" controls preload="none">
+            Your browser does not support audio playback.
+        </audio>
     </div>
 
-    <div id="results">
-        <h2>Quiz completed</h2>
+    <p class="instruction">?</p>
 
-        <p>Score:</p>
+    <div id="answers"></div>
 
-        <div class="final-score" id="final-score"></div>
+    <button class="main-button" id="submit-button" disabled>
+        submit
+    </button>
 
-        <div class="final-percentage" id="final-percentage"></div>
+    <div id="feedback"></div>
 
-        <p id="result-message"></p>
+    <div id="credit"></div>
 
-        <button class="main-button" id="restart-button">
-            Play again
-        </button>
-    </div>
+    <button class="main-button" id="next-button" hidden>
+        next
+    </button>
 
     <p id="status">Loading bird data...</p>
 
 </div>
 
 <script>
-    // Quiz settings
-    const TOTAL_QUESTIONS = 30;
-    const POINTS_PER_CORRECT_ANSWER = 1;
-
     // Page elements
     const audio = document.getElementById("audio");
     const answersContainer = document.getElementById("answers");
@@ -349,15 +272,10 @@
     const questionNumber = document.getElementById("question-number");
     const status = document.getElementById("status");
     const modeButtons = document.querySelectorAll(".mode-button");
-    const scoreDisplay = document.getElementById("score-display");
-    const progressBar = document.getElementById("progress-bar");
-    const results = document.getElementById("results");
-    const quizArea = document.getElementById("quiz-area");
-    const modeSelection = document.getElementById("mode-selection");
-    const finalScore = document.getElementById("final-score");
-    const finalPercentage = document.getElementById("final-percentage");
-    const resultMessage = document.getElementById("result-message");
-    const restartButton = document.getElementById("restart-button");
+
+    // Quiz settings
+    const TOTAL_QUESTIONS = 30;
+    const POINTS_PER_CORRECT_ANSWER = 1;
 
     // Quiz variables
     let selectedMode = null;
@@ -366,8 +284,8 @@
     let currentRecording = null;
     let selectedAnswer = null;
     let questionCount = 0;
-    let score = 0;
     let speciesPool = [];
+    let score = 0;
     let quizFinished = false;
 
     // Shuffle an array
@@ -420,7 +338,7 @@
         );
     }
 
-    // Get the next species without repeating
+    // Get the next species without repeating until the pool is empty
     function getNextSpecies() {
         if (speciesPool.length === 0) {
             speciesPool = shuffle(getEligibleSpecies());
@@ -429,16 +347,12 @@
         return speciesPool.pop();
     }
 
-    // Update the score and progress display
-    function updateProgress() {
-        scoreDisplay.textContent =
-            "Score: " + score + " / " + TOTAL_QUESTIONS;
-
+    // Update the question number and score display
+    function updateQuestionDisplay() {
         questionNumber.textContent =
-            "Question " + questionCount + " of " + TOTAL_QUESTIONS;
-
-        progressBar.style.width =
-            (questionCount / TOTAL_QUESTIONS * 100) + "%";
+            "Question " + questionCount + " of " +
+            TOTAL_QUESTIONS + " | Score: " + score +
+            " / " + TOTAL_QUESTIONS;
     }
 
     // Start the quiz in the selected mode
@@ -447,12 +361,11 @@
 
         const eligibleSpecies = getEligibleSpecies();
 
-        if (eligibleSpecies.length < TOTAL_QUESTIONS) {
+        if (eligibleSpecies.length < 4) {
             status.textContent =
-                "Only " + eligibleSpecies.length +
-                " species have recordings in this mode. " +
-                "min 30 needed for quiz " +
-                "Try another mode.";
+                "There are only " + eligibleSpecies.length +
+                " species with recordings in this mode. " +
+                "At least four are needed. Try another mode.";
 
             return;
         }
@@ -460,7 +373,7 @@
         // Reset the quiz
         questionCount = 0;
         score = 0;
-        speciesPool = shuffle(eligibleSpecies);
+        speciesPool = [];
         selectedAnswer = null;
         quizFinished = false;
 
@@ -472,23 +385,14 @@
             );
         });
 
-        // Reset the display
-        quizArea.style.display = "block";
-        results.style.display = "none";
-        modeSelection.style.display = "block";
-
-        scoreDisplay.textContent = "Score: 0 / 30";
-        progressBar.style.width = "0%";
-
         status.textContent = "";
+        nextButton.textContent = "Next question";
 
         newQuestion();
     }
 
     // Start a new question
     function newQuestion() {
-        if (quizFinished) return;
-
         selectedAnswer = null;
 
         feedback.className = "";
@@ -513,13 +417,19 @@
 
         if (!currentQuestion) {
             status.textContent =
-                "No more species are available.";
+                "No species are available in this quiz mode.";
             return;
         }
 
         // Select a recording for the current mode
         const eligibleRecordings =
             getEligibleRecordings(currentQuestion);
+
+        if (eligibleRecordings.length === 0) {
+            status.textContent =
+                "No suitable recording was found. Please try again.";
+            return;
+        }
 
         currentRecording = eligibleRecordings[
             Math.floor(Math.random() * eligibleRecordings.length)
@@ -528,7 +438,7 @@
         audio.src = currentRecording.audio_url;
         audio.load();
 
-        updateProgress();
+        updateQuestionDisplay();
 
         // Find other species with recordings in this mode
         const availableSpecies = getEligibleSpecies();
@@ -579,14 +489,37 @@
 
             button.className = "answer-button";
 
-            button.textContent =
-                `${choice.english_name} (${choice.scientific_name})`;
+            // Display Finnish and English names
+            const finnishName = choice.finnish_name || "";
+            const englishName = choice.english_name || "";
+            const scientificName = choice.scientific_name || "";
 
-            // Store the scientific name for reliable answer checking
-            button.dataset.scientificName = choice.scientific_name;
+            const mainName = document.createElement("span");
+
+            if (finnishName) {
+                mainName.textContent =
+                    finnishName + " – " + englishName;
+            } else {
+                mainName.textContent = englishName;
+            }
+
+            const scientific = document.createElement("small");
+            const italic = document.createElement("em");
+
+            italic.textContent = scientificName;
+            scientific.appendChild(italic);
+
+            button.append(
+                mainName,
+                document.createElement("br"),
+                scientific
+            );
+
+            // Store scientific name for answer checking
+            button.dataset.scientificName = scientificName;
 
             button.addEventListener("click", () => {
-                if (submitButton.disabled || quizFinished) return;
+                if (submitButton.disabled) return;
 
                 selectedAnswer = choice;
 
@@ -605,10 +538,8 @@
 
     // Check the selected answer
     function checkAnswer() {
-        if (!selectedAnswer || quizFinished) {
-            if (!selectedAnswer) {
-                status.textContent = "Please select an answer first.";
-            }
+        if (!selectedAnswer) {
+            status.textContent = "Please select an answer first.";
             return;
         }
 
@@ -618,6 +549,14 @@
             selectedAnswer.scientific_name ===
             currentQuestion.scientific_name;
 
+        // Update score
+        if (correct) {
+            score += POINTS_PER_CORRECT_ANSWER;
+        }
+
+        updateQuestionDisplay();
+
+        // Highlight the correct and incorrect answers
         const buttons =
             document.querySelectorAll(".answer-button");
 
@@ -637,29 +576,31 @@
             }
         });
 
-        if (correct) {
-            score += POINTS_PER_CORRECT_ANSWER;
+        // Prepare the correct answer text
+        const correctFinnish = currentQuestion.finnish_name || "";
+        const correctEnglish = currentQuestion.english_name || "";
+        const correctScientific = currentQuestion.scientific_name;
 
+        const correctName = correctFinnish
+            ? correctFinnish + " – " + correctEnglish
+            : correctEnglish;
+
+        // Show feedback
+        if (correct) {
             feedback.textContent =
-                "Correct :) " +
-                currentQuestion.english_name +
-                " (" + currentQuestion.scientific_name + ").";
+                "Correct :) " + correctName +
+                " (" + correctScientific + ").";
 
             feedback.className = "correct-feedback";
         } else {
             feedback.textContent =
-                "Wrong :( Correct answer " +
-                currentQuestion.english_name +
-                " (" + currentQuestion.scientific_name + ").";
+                "Wrong :( Correct " +
+                correctName + " (" + correctScientific + ").";
 
             feedback.className = "incorrect-feedback";
         }
 
         feedback.style.display = "block";
-
-        // Update score
-        scoreDisplay.textContent =
-            "Score: " + score + " / " + TOTAL_QUESTIONS;
 
         // Display recording information and attribution
         const recording = currentRecording;
@@ -669,9 +610,9 @@
         const details = document.createElement("p");
 
         details.textContent =
-            "Recording by " + recording.recordist + ". " +
-            "Quality: " + recording.quality + ". " +
-            "Type: " + recording.type + ".";
+            "Recording by " + (recording.recordist || "Unknown") + ". " +
+            "Quality: " + (recording.quality || "Unknown") + ". " +
+            "Type: " + (recording.type || "Unknown") + ".";
 
         const sourceLink = document.createElement("a");
 
@@ -697,75 +638,74 @@
         submitButton.hidden = true;
         nextButton.hidden = false;
 
-        // Change the final button on question 30
-        if (questionCount === TOTAL_QUESTIONS) {
+        if (questionCount >= TOTAL_QUESTIONS) {
             nextButton.textContent = "See final results";
         } else {
-            nextButton.textContent = "next question";
+            nextButton.textContent = "Next question";
         }
     }
 
-    // Finish the quiz and display results
-    function finishQuiz() {
+    // Show final results
+    function showResults() {
         quizFinished = true;
 
         audio.pause();
+        audio.removeAttribute("src");
+        audio.load();
 
-        quizArea.style.display = "none";
-        results.style.display = "block";
+        answersContainer.replaceChildren();
+        credit.replaceChildren();
+
+        submitButton.hidden = true;
+        nextButton.hidden = false;
+        nextButton.textContent = "Play again";
+
+        questionNumber.textContent = "Quiz completed!";
 
         const percentage = Math.round(
             (score / TOTAL_QUESTIONS) * 100
         );
 
-        finalScore.textContent =
-            score + " / " + TOTAL_QUESTIONS;
+        let message = "";
 
-        finalPercentage.textContent =
-            percentage + "% correct";
-
-        if (percentage === 100) {
-            resultMessage.textContent =
-                "100% Olet oikea lintuinfluensseri";
-        } else if (percentage >= 80) {
-            resultMessage.textContent =
-                "Erinomaista työtä! Ahvis kutsuu";
-        } else if (percentage >= 60) {
-            resultMessage.textContent =
-                "Hyvää työtä! ";
-        } else if (percentage >= 40) {
-            resultMessage.textContent =
-                "Ihan ok. Vielä pitää treenata ;).";
+        if (percentage >= 90) {
+            message = "Upeeta! Olet oikea lintuinfluensseri";
+        } else if (percentage >= 70) {
+            message = "Erinomaista työtä. Ahvis kutsuu.";
+        } else if (percentage >= 50) {
+            message = "Hyvää työtä!.";
         } else {
-            resultMessage.textContent =
-                "Treeniä tarvitaan lisää";
+            message = "Iha ok, treeniä vaa lisää";
         }
+
+        feedback.textContent =
+            "Your final score: " + score + " / " +
+            TOTAL_QUESTIONS + " (" + percentage + "%). " +
+            message;
+
+        feedback.className = "correct-feedback";
+        feedback.style.display = "block";
 
         status.textContent = "";
-    }
-
-    // Move to the next question or show results
-    function goToNextQuestion() {
-        if (questionCount === TOTAL_QUESTIONS) {
-            finishQuiz();
-        } else {
-            newQuestion();
-        }
     }
 
     // Button event listeners
     submitButton.addEventListener("click", checkAnswer);
 
-    nextButton.addEventListener("click", goToNextQuestion);
+    nextButton.addEventListener("click", () => {
+        if (quizFinished) {
+            startQuiz(selectedMode);
+        } else if (questionCount >= TOTAL_QUESTIONS) {
+            showResults();
+        } else {
+            newQuestion();
+        }
+    });
 
     modeButtons.forEach(button => {
         button.addEventListener("click", () => {
             startQuiz(button.dataset.mode);
         });
-    });
-
-    restartButton.addEventListener("click", () => {
-        startQuiz(selectedMode);
     });
 
     // Load the bird data when the page opens
@@ -781,15 +721,19 @@
 
             const data = await response.json();
 
+            if (!Array.isArray(data)) {
+                throw new Error("The bird data is not in the expected format.");
+            }
+
             // Only include species with recordings
             species = data.filter(bird =>
                 Array.isArray(bird.recordings) &&
                 bird.recordings.length > 0
             );
 
-            if (species.length < TOTAL_QUESTIONS) {
+            if (species.length < 4) {
                 throw new Error(
-                    "Not enough species with recordings for a 30-question quiz."
+                    "Not enough species with recordings."
                 );
             }
 
@@ -799,7 +743,7 @@
             });
 
             status.textContent =
-                "Data ok. choose quiz mode.";
+                "Bird data loaded! Choose a quiz mode to begin.";
 
         } catch (error) {
             questionNumber.textContent =
@@ -807,13 +751,13 @@
 
             status.textContent =
                 "Could not load the quiz data. " +
-                "Check that birds_with_taxonomy.json is inside " +
-                "the data folder in your GitHub repository. " +
+                "Make sure the local web server is running from " +
+                "the project folder. " +
                 error.message;
         }
     }
 
-    // Load data once. The user starts by choosing a mode.
+    // Load data once. The user starts the quiz by choosing a mode.
     loadQuizData();
 
 </script>
