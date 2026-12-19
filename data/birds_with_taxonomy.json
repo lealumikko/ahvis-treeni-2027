@@ -16,7 +16,8 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "Tundraurpiainen"
   },
   {
     "scientific_name": "Sterna paradisaea",
@@ -79,7 +80,8 @@
       }
     ],
     "family": "Laridae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "lapintiira"
   },
   {
     "scientific_name": "Phylloscopus borealis",
@@ -142,14 +144,16 @@
       }
     ],
     "family": "Phylloscopidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "lapinuunilintu"
   },
   {
     "scientific_name": "Cyanistes cyanus",
     "english_name": "Azure Tit",
     "recordings": [],
     "family": "Paridae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "valkopäätiainen"
   },
   {
     "scientific_name": "Zapornia pusilla",
@@ -179,7 +183,8 @@
       }
     ],
     "family": "Rallidae",
-    "order": "Gruiformes"
+    "order": "Gruiformes",
+    "finnish_name": "kääpiöhuitti"
   },
   {
     "scientific_name": "Calidris bairdii",
@@ -198,7 +203,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "eskimosirri"
   },
   {
     "scientific_name": "Limosa lapponica",
@@ -261,7 +267,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "punakuiri"
   },
   {
     "scientific_name": "Hirundo rustica",
@@ -324,7 +331,8 @@
       }
     ],
     "family": "Hirundinidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "haarapääsky"
   },
   {
     "scientific_name": "Branta leucopsis",
@@ -387,7 +395,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "valkoposkihanhi"
   },
   {
     "scientific_name": "Curruca nisoria",
@@ -450,7 +459,8 @@
       }
     ],
     "family": "Sylviidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "kirjokerttu"
   },
   {
     "scientific_name": "Panurus biarmicus",
@@ -502,7 +512,8 @@
       }
     ],
     "family": "Panuridae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "viiksitimali"
   },
   {
     "scientific_name": "Lyrurus tetrix",
@@ -565,7 +576,8 @@
       }
     ],
     "family": "Phasianidae",
-    "order": "Galliformes"
+    "order": "Galliformes",
+    "finnish_name": "teeri"
   },
   {
     "scientific_name": "Cepphus grylle",
@@ -606,7 +618,8 @@
       }
     ],
     "family": "Alcidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "riskilä"
   },
   {
     "scientific_name": "Phoenicurus ochruros",
@@ -647,7 +660,8 @@
       }
     ],
     "family": "Muscicapidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "mustaleppälintu"
   },
   {
     "scientific_name": "Chlidonias niger",
@@ -666,7 +680,8 @@
       }
     ],
     "family": "Laridae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "mustatiira"
   },
   {
     "scientific_name": "Dryocopus martius",
@@ -729,7 +744,8 @@
       }
     ],
     "family": "Picidae",
-    "order": "Piciformes"
+    "order": "Piciformes",
+    "finnish_name": "palokärki"
   },
   {
     "scientific_name": "Chroicocephalus ridibundus",
@@ -792,7 +808,8 @@
       }
     ],
     "family": "Laridae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "naurulokki"
   },
   {
     "scientific_name": "Rissa tridactyla",
@@ -844,7 +861,8 @@
       }
     ],
     "family": "Laridae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "pikkukajava"
   },
   {
     "scientific_name": "Podiceps nigricollis",
@@ -863,7 +881,8 @@
       }
     ],
     "family": "Podicipedidae",
-    "order": "Podicipediformes"
+    "order": "Podicipediformes",
+    "finnish_name": "mustakaulauikku"
   },
   {
     "scientific_name": "Limosa limosa",
@@ -926,7 +945,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "mustapyrstökuiri"
   },
   {
     "scientific_name": "Gavia arctica",
@@ -989,7 +1009,8 @@
       }
     ],
     "family": "Gaviidae",
-    "order": "Gaviiformes"
+    "order": "Gaviiformes",
+    "finnish_name": "kuikka"
   },
   {
     "scientific_name": "Luscinia svecica",
@@ -1052,7 +1073,8 @@
       }
     ],
     "family": "Muscicapidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "sinirinta"
   },
   {
     "scientific_name": "Acrocephalus dumetorum",
@@ -1115,7 +1137,8 @@
       }
     ],
     "family": "Acrocephalidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "viitakerttunen"
   },
   {
     "scientific_name": "Bombycilla garrulus",
@@ -1178,7 +1201,8 @@
       }
     ],
     "family": "Bombycillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "tilhi"
   },
   {
     "scientific_name": "Iduna caligata",
@@ -1241,7 +1265,8 @@
       }
     ],
     "family": "Acrocephalidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "pikkukultarinta"
   },
   {
     "scientific_name": "Aegolius funereus",
@@ -1304,7 +1329,8 @@
       }
     ],
     "family": "Strigidae",
-    "order": "Strigiformes"
+    "order": "Strigiformes",
+    "finnish_name": "helmipöllö"
   },
   {
     "scientific_name": "Fringilla montifringilla",
@@ -1367,7 +1393,8 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "järripeippo"
   },
   {
     "scientific_name": "Branta bernicla",
@@ -1430,7 +1457,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "sepelhanhi"
   },
   {
     "scientific_name": "Calidris falcinellus",
@@ -1493,7 +1521,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "jänkäsirriäinen"
   },
   {
     "scientific_name": "Branta canadensis",
@@ -1556,7 +1585,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "kanadanhanhi"
   },
   {
     "scientific_name": "Hydroprogne caspia",
@@ -1619,7 +1649,8 @@
       }
     ],
     "family": "Laridae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "räyskä"
   },
   {
     "scientific_name": "Motacilla citreola",
@@ -1682,7 +1713,8 @@
       }
     ],
     "family": "Motacillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "sitruunavästäräkki"
   },
   {
     "scientific_name": "Periparus ater",
@@ -1745,14 +1777,16 @@
       }
     ],
     "family": "Paridae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "kuusitiainen"
   },
   {
     "scientific_name": "Ficedula albicollis",
     "english_name": "Collared Flycatcher",
     "recordings": [],
     "family": "Muscicapidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "sepelsieppo"
   },
   {
     "scientific_name": "Turdus merula",
@@ -1815,14 +1849,16 @@
       }
     ],
     "family": "Turdidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "mustarastas"
   },
   {
     "scientific_name": "Buteo buteo",
     "english_name": "Common Buzzard",
     "recordings": [],
     "family": "Accipitridae",
-    "order": "Accipitriformes"
+    "order": "Accipitriformes",
+    "finnish_name": "hiirihaukka"
   },
   {
     "scientific_name": "Fringilla coelebs",
@@ -1885,7 +1921,8 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "peippo"
   },
   {
     "scientific_name": "Phylloscopus collybita",
@@ -1948,7 +1985,8 @@
       }
     ],
     "family": "Phylloscopidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "tiltaltti"
   },
   {
     "scientific_name": "Grus grus",
@@ -2011,7 +2049,8 @@
       }
     ],
     "family": "Gruidae",
-    "order": "Gruiformes"
+    "order": "Gruiformes",
+    "finnish_name": "kurki"
   },
   {
     "scientific_name": "Cuculus canorus",
@@ -2074,7 +2113,8 @@
       }
     ],
     "family": "Cuculidae",
-    "order": "Cuculiformes"
+    "order": "Cuculiformes",
+    "finnish_name": "käki"
   },
   {
     "scientific_name": "Somateria mollissima",
@@ -2137,7 +2177,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "haahka"
   },
   {
     "scientific_name": "Regulus ignicapilla",
@@ -2200,7 +2241,8 @@
       }
     ],
     "family": "Regulidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "tulipäähippiäinen"
   },
   {
     "scientific_name": "Bucephala clangula",
@@ -2263,7 +2305,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "telkkä"
   },
   {
     "scientific_name": "Locustella naevia",
@@ -2326,7 +2369,8 @@
       }
     ],
     "family": "Locustellidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "pensassirkkalintu"
   },
   {
     "scientific_name": "Tringa nebularia",
@@ -2389,7 +2433,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "valkoviklo"
   },
   {
     "scientific_name": "Larus canus",
@@ -2452,7 +2497,8 @@
       }
     ],
     "family": "Laridae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "kalalokki"
   },
   {
     "scientific_name": "Delichon urbicum",
@@ -2515,7 +2561,8 @@
       }
     ],
     "family": "Hirundinidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "räystäspääsky"
   },
   {
     "scientific_name": "Falco tinnunculus",
@@ -2578,14 +2625,16 @@
       }
     ],
     "family": "Falconidae",
-    "order": "Falconiformes"
+    "order": "Falconiformes",
+    "finnish_name": "tuulihaukka"
   },
   {
     "scientific_name": "Alcedo atthis",
     "english_name": "Common Kingfisher",
     "recordings": [],
     "family": "Alcedinidae",
-    "order": "Coraciiformes"
+    "order": "Coraciiformes",
+    "finnish_name": "kuningaskalastaja"
   },
   {
     "scientific_name": "Linaria cannabina",
@@ -2648,7 +2697,8 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "hemppo"
   },
   {
     "scientific_name": "Mergus merganser",
@@ -2711,7 +2761,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "isokoskelo"
   },
   {
     "scientific_name": "Gallinula chloropus",
@@ -2774,7 +2825,8 @@
       }
     ],
     "family": "Rallidae",
-    "order": "Gruiformes"
+    "order": "Gruiformes",
+    "finnish_name": "liejukana"
   },
   {
     "scientific_name": "Uria aalge",
@@ -2793,7 +2845,8 @@
       }
     ],
     "family": "Alcidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "etelänkiisla"
   },
   {
     "scientific_name": "Luscinia megarhynchos",
@@ -2845,7 +2898,8 @@
       }
     ],
     "family": "Muscicapidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "etelänsatakieli"
   },
   {
     "scientific_name": "Phasianus colchicus",
@@ -2908,7 +2962,8 @@
       }
     ],
     "family": "Phasianidae",
-    "order": "Galliformes"
+    "order": "Galliformes",
+    "finnish_name": "fasaani"
   },
   {
     "scientific_name": "Aythya ferina",
@@ -2927,7 +2982,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "punasotka"
   },
   {
     "scientific_name": "Coturnix coturnix",
@@ -2990,7 +3046,8 @@
       }
     ],
     "family": "Phasianidae",
-    "order": "Galliformes"
+    "order": "Galliformes",
+    "finnish_name": "viiriäinen"
   },
   {
     "scientific_name": "Acanthis flammea",
@@ -3053,7 +3110,8 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "urpiainen"
   },
   {
     "scientific_name": "Tringa totanus",
@@ -3116,7 +3174,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "punajalkaviklo"
   },
   {
     "scientific_name": "Phoenicurus phoenicurus",
@@ -3179,7 +3238,8 @@
       }
     ],
     "family": "Muscicapidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "leppälintu"
   },
   {
     "scientific_name": "Emberiza schoeniclus",
@@ -3242,7 +3302,8 @@
       }
     ],
     "family": "Emberizidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "Pajusirkku"
   },
   {
     "scientific_name": "Charadrius hiaticula",
@@ -3305,7 +3366,8 @@
       }
     ],
     "family": "Charadriidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "tylli"
   },
   {
     "scientific_name": "Carpodacus erythrinus",
@@ -3368,7 +3430,8 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "punavarpunen"
   },
   {
     "scientific_name": "Actitis hypoleucos",
@@ -3431,21 +3494,24 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "rantasipi"
   },
   {
     "scientific_name": "Melanitta nigra",
     "english_name": "Common Scoter",
     "recordings": [],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "mustalintu"
   },
   {
     "scientific_name": "Tadorna tadorna",
     "english_name": "Common Shelduck",
     "recordings": [],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "ristisorsa"
   },
   {
     "scientific_name": "Gallinago gallinago",
@@ -3508,7 +3574,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "taivaanvuohi"
   },
   {
     "scientific_name": "Sturnus vulgaris",
@@ -3571,7 +3638,8 @@
       }
     ],
     "family": "Sturnidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "kottarainen"
   },
   {
     "scientific_name": "Apus apus",
@@ -3634,7 +3702,8 @@
       }
     ],
     "family": "Apodidae",
-    "order": "Apodiformes"
+    "order": "Apodiformes",
+    "finnish_name": "tervapääsky"
   },
   {
     "scientific_name": "Sterna hirundo",
@@ -3697,7 +3766,8 @@
       }
     ],
     "family": "Laridae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "kalatiira"
   },
   {
     "scientific_name": "Curruca communis",
@@ -3760,7 +3830,8 @@
       }
     ],
     "family": "Sylviidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "pensaskerttu"
   },
   {
     "scientific_name": "Columba palumbus",
@@ -3823,14 +3894,16 @@
       }
     ],
     "family": "Columbidae",
-    "order": "Columbiformes"
+    "order": "Columbiformes",
+    "finnish_name": "sepelkyyhky"
   },
   {
     "scientific_name": "Emberiza calandra",
     "english_name": "Corn Bunting",
     "recordings": [],
     "family": "Emberizidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "harmaasirkku"
   },
   {
     "scientific_name": "Crex crex",
@@ -3893,7 +3966,8 @@
       }
     ],
     "family": "Rallidae",
-    "order": "Gruiformes"
+    "order": "Gruiformes",
+    "finnish_name": "ruisrääkkä"
   },
   {
     "scientific_name": "Calidris ferruginea",
@@ -3934,7 +4008,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "kuovisirri"
   },
   {
     "scientific_name": "Calidris alpina",
@@ -3997,7 +4072,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "suosirri"
   },
   {
     "scientific_name": "Prunella modularis",
@@ -4060,21 +4136,24 @@
       }
     ],
     "family": "Prunellidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "rautiainen"
   },
   {
     "scientific_name": "Phylloscopus fuscatus",
     "english_name": "Dusky Warbler",
     "recordings": [],
     "family": "Phylloscopidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "ruskouunilintu"
   },
   {
     "scientific_name": "Curruca cantillans",
     "english_name": "Eastern Subalpine Warbler",
     "recordings": [],
     "family": "Sylviidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "idänrusokerttu"
   },
   {
     "scientific_name": "Botaurus stellaris",
@@ -4137,7 +4216,8 @@
       }
     ],
     "family": "Ardeidae",
-    "order": "Pelecaniformes"
+    "order": "Pelecaniformes",
+    "finnish_name": "kaulushaikara"
   },
   {
     "scientific_name": "Sylvia atricapilla",
@@ -4200,7 +4280,8 @@
       }
     ],
     "family": "Sylviidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "mustapääkerttu"
   },
   {
     "scientific_name": "Cyanistes caeruleus",
@@ -4263,7 +4344,8 @@
       }
     ],
     "family": "Paridae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "sinitiainen"
   },
   {
     "scientific_name": "Pyrrhula pyrrhula",
@@ -4326,14 +4408,16 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "punatulkku"
   },
   {
     "scientific_name": "Streptopelia decaocto",
     "english_name": "Eurasian Collared Dove",
     "recordings": [],
     "family": "Columbidae",
-    "order": "Columbiformes"
+    "order": "Columbiformes",
+    "finnish_name": "turkinkyyhky"
   },
   {
     "scientific_name": "Fulica atra",
@@ -4396,7 +4480,8 @@
       }
     ],
     "family": "Rallidae",
-    "order": "Gruiformes"
+    "order": "Gruiformes",
+    "finnish_name": "nokikana"
   },
   {
     "scientific_name": "Numenius arquata",
@@ -4459,7 +4544,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "kuovi"
   },
   {
     "scientific_name": "Charadrius morinellus",
@@ -4522,7 +4608,8 @@
       }
     ],
     "family": "Charadriidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "Keräkurmitsa"
   },
   {
     "scientific_name": "Bubo bubo",
@@ -4585,7 +4672,8 @@
       }
     ],
     "family": "Strigidae",
-    "order": "Strigiformes"
+    "order": "Strigiformes",
+    "finnish_name": "huuhkaja"
   },
   {
     "scientific_name": "Oriolus oriolus",
@@ -4648,7 +4736,8 @@
       }
     ],
     "family": "Oriolidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "kuhankeittäjä"
   },
   {
     "scientific_name": "Falco subbuteo",
@@ -4711,7 +4800,8 @@
       }
     ],
     "family": "Falconidae",
-    "order": "Falconiformes"
+    "order": "Falconiformes",
+    "finnish_name": "nuolihaukka"
   },
   {
     "scientific_name": "Garrulus glandarius",
@@ -4774,7 +4864,8 @@
       }
     ],
     "family": "Corvidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "närhi"
   },
   {
     "scientific_name": "Pica pica",
@@ -4837,7 +4928,8 @@
       }
     ],
     "family": "Corvidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "harakka"
   },
   {
     "scientific_name": "Sitta europaea",
@@ -4900,7 +4992,8 @@
       }
     ],
     "family": "Sittidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "pähkinänakkeli"
   },
   {
     "scientific_name": "Haematopus ostralegus",
@@ -4963,7 +5056,8 @@
       }
     ],
     "family": "Haematopodidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "meriharakka"
   },
   {
     "scientific_name": "Remiz pendulinus",
@@ -5004,7 +5098,8 @@
       }
     ],
     "family": "Remizidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "pussitiainen"
   },
   {
     "scientific_name": "Glaucidium passerinum",
@@ -5067,7 +5162,8 @@
       }
     ],
     "family": "Strigidae",
-    "order": "Strigiformes"
+    "order": "Strigiformes",
+    "finnish_name": "varpuspöllö"
   },
   {
     "scientific_name": "Acrocephalus scirpaceus",
@@ -5130,7 +5226,8 @@
       }
     ],
     "family": "Acrocephalidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "rytikerttunen"
   },
   {
     "scientific_name": "Otus scops",
@@ -5160,7 +5257,8 @@
       }
     ],
     "family": "Strigidae",
-    "order": "Strigiformes"
+    "order": "Strigiformes",
+    "finnish_name": "kyläpöllönen"
   },
   {
     "scientific_name": "Spinus spinus",
@@ -5223,7 +5321,8 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "vihervarpunen"
   },
   {
     "scientific_name": "Alauda arvensis",
@@ -5286,7 +5385,8 @@
       }
     ],
     "family": "Alaudidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "kiuru"
   },
   {
     "scientific_name": "Accipiter nisus",
@@ -5327,7 +5427,8 @@
       }
     ],
     "family": "Accipitridae",
-    "order": "Accipitriformes"
+    "order": "Accipitriformes",
+    "finnish_name": "varpushaukka"
   },
   {
     "scientific_name": "Anas crecca",
@@ -5390,7 +5491,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "tavi"
   },
   {
     "scientific_name": "Picoides tridactylus",
@@ -5453,7 +5555,8 @@
       }
     ],
     "family": "Picidae",
-    "order": "Piciformes"
+    "order": "Piciformes",
+    "finnish_name": "pohjantikka"
   },
   {
     "scientific_name": "Passer montanus",
@@ -5516,7 +5619,8 @@
       }
     ],
     "family": "Passeridae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "pikkuvarpunen"
   },
   {
     "scientific_name": "Certhia familiaris",
@@ -5579,7 +5683,8 @@
       }
     ],
     "family": "Certhiidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "puukiipijä"
   },
   {
     "scientific_name": "Numenius phaeopus",
@@ -5642,7 +5747,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "pikkukuovi"
   },
   {
     "scientific_name": "Mareca penelope",
@@ -5705,7 +5811,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "haapana"
   },
   {
     "scientific_name": "Scolopax rusticola",
@@ -5768,7 +5875,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "lehtokurppa"
   },
   {
     "scientific_name": "Troglodytes troglodytes",
@@ -5831,7 +5939,8 @@
       }
     ],
     "family": "Troglodytidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "Peukaloinen"
   },
   {
     "scientific_name": "Jynx torquilla",
@@ -5894,14 +6003,16 @@
       }
     ],
     "family": "Picidae",
-    "order": "Piciformes"
+    "order": "Piciformes",
+    "finnish_name": "käenpiika"
   },
   {
     "scientific_name": "Merops apiaster",
     "english_name": "European Bee-eater",
     "recordings": [],
     "family": "Meropidae",
-    "order": "Coraciiformes"
+    "order": "Coraciiformes",
+    "finnish_name": "mehiläissyöjä"
   },
   {
     "scientific_name": "Lophophanes cristatus",
@@ -5964,7 +6075,8 @@
       }
     ],
     "family": "Paridae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "töyhtötiainen"
   },
   {
     "scientific_name": "Pluvialis apricaria",
@@ -6027,7 +6139,8 @@
       }
     ],
     "family": "Charadriidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "kapustarinta"
   },
   {
     "scientific_name": "Carduelis carduelis",
@@ -6090,7 +6203,8 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "tikli"
   },
   {
     "scientific_name": "Chloris chloris",
@@ -6153,7 +6267,8 @@
       }
     ],
     "family": null,
-    "order": null
+    "order": null,
+    "finnish_name": "viherpeippo"
   },
   {
     "scientific_name": "Larus argentatus",
@@ -6216,7 +6331,8 @@
       }
     ],
     "family": "Laridae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "harmaalokki"
   },
   {
     "scientific_name": "Pernis apivorus",
@@ -6246,7 +6362,8 @@
       }
     ],
     "family": "Accipitridae",
-    "order": "Accipitriformes"
+    "order": "Accipitriformes",
+    "finnish_name": "mehiläishaukka"
   },
   {
     "scientific_name": "Caprimulgus europaeus",
@@ -6309,7 +6426,8 @@
       }
     ],
     "family": "Caprimulgidae",
-    "order": "Caprimulgiformes"
+    "order": "Caprimulgiformes",
+    "finnish_name": "kehrääjä"
   },
   {
     "scientific_name": "Ficedula hypoleuca",
@@ -6372,7 +6490,8 @@
       }
     ],
     "family": "Muscicapidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "kirjosieppo"
   },
   {
     "scientific_name": "Erithacus rubecula",
@@ -6435,7 +6554,8 @@
       }
     ],
     "family": "Muscicapidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "punarinta"
   },
   {
     "scientific_name": "Anthus petrosus",
@@ -6498,7 +6618,8 @@
       }
     ],
     "family": "Motacillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "luotokirvinen"
   },
   {
     "scientific_name": "Serinus serinus",
@@ -6528,7 +6649,8 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "keltahemppo"
   },
   {
     "scientific_name": "Turdus pilaris",
@@ -6591,7 +6713,8 @@
       }
     ],
     "family": "Turdidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "räkättirastas"
   },
   {
     "scientific_name": "Mareca strepera",
@@ -6654,7 +6777,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "harmaasorsa"
   },
   {
     "scientific_name": "Sylvia borin",
@@ -6717,7 +6841,8 @@
       }
     ],
     "family": "Sylviidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "lehtokerttu"
   },
   {
     "scientific_name": "Spatula querquedula",
@@ -6758,7 +6883,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "heinätavi"
   },
   {
     "scientific_name": "Regulus regulus",
@@ -6821,7 +6947,8 @@
       }
     ],
     "family": "Regulidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "hippiäinen"
   },
   {
     "scientific_name": "Aquila chrysaetos",
@@ -6840,7 +6967,8 @@
       }
     ],
     "family": "Accipitridae",
-    "order": "Accipitriformes"
+    "order": "Accipitriformes",
+    "finnish_name": "maakotka"
   },
   {
     "scientific_name": "Larus marinus",
@@ -6903,7 +7031,8 @@
       }
     ],
     "family": "Laridae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "merilokki"
   },
   {
     "scientific_name": "Phalacrocorax carbo",
@@ -6933,7 +7062,8 @@
       }
     ],
     "family": "Phalacrocoracidae",
-    "order": "Suliformes"
+    "order": "Suliformes",
+    "finnish_name": "merimetso"
   },
   {
     "scientific_name": "Podiceps cristatus",
@@ -6996,14 +7126,16 @@
       }
     ],
     "family": "Podicipedidae",
-    "order": "Podicipediformes"
+    "order": "Podicipediformes",
+    "finnish_name": "silkkiuikku"
   },
   {
     "scientific_name": "Ardea alba",
     "english_name": "Great Egret",
     "recordings": [],
     "family": "Ardeidae",
-    "order": "Pelecaniformes"
+    "order": "Pelecaniformes",
+    "finnish_name": "jalohaikara"
   },
   {
     "scientific_name": "Strix nebulosa",
@@ -7066,7 +7198,8 @@
       }
     ],
     "family": "Strigidae",
-    "order": "Strigiformes"
+    "order": "Strigiformes",
+    "finnish_name": "lapinpöllö"
   },
   {
     "scientific_name": "Lanius excubitor",
@@ -7129,7 +7262,8 @@
       }
     ],
     "family": "Laniidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "isolepinkäinen"
   },
   {
     "scientific_name": "Acrocephalus arundinaceus",
@@ -7192,7 +7326,8 @@
       }
     ],
     "family": "Acrocephalidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "rastaskerttunen"
   },
   {
     "scientific_name": "Gallinago media",
@@ -7255,7 +7390,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "heinäkurppa"
   },
   {
     "scientific_name": "Dendrocopos major",
@@ -7318,7 +7454,8 @@
       }
     ],
     "family": "Picidae",
-    "order": "Piciformes"
+    "order": "Piciformes",
+    "finnish_name": "käpytikka"
   },
   {
     "scientific_name": "Parus major",
@@ -7381,14 +7518,16 @@
       }
     ],
     "family": "Paridae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "talitiainen"
   },
   {
     "scientific_name": "Aythya marila",
     "english_name": "Greater Scaup",
     "recordings": [],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "lapasotka"
   },
   {
     "scientific_name": "Anser albifrons",
@@ -7451,7 +7590,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "tundrahanhi"
   },
   {
     "scientific_name": "Tringa ochropus",
@@ -7514,7 +7654,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "metsäviklo"
   },
   {
     "scientific_name": "Phylloscopus trochiloides",
@@ -7577,7 +7718,8 @@
       }
     ],
     "family": "Phylloscopidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "idänuunilintu"
   },
   {
     "scientific_name": "Ardea cinerea",
@@ -7640,7 +7782,8 @@
       }
     ],
     "family": "Ardeidae",
-    "order": "Pelecaniformes"
+    "order": "Pelecaniformes",
+    "finnish_name": "harmaahaikara"
   },
   {
     "scientific_name": "Perdix perdix",
@@ -7659,21 +7802,24 @@
       }
     ],
     "family": "Phasianidae",
-    "order": "Galliformes"
+    "order": "Galliformes",
+    "finnish_name": "peltopyy"
   },
   {
     "scientific_name": "Pluvialis squatarola",
     "english_name": "Grey Plover",
     "recordings": [],
     "family": "Charadriidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "tundrakurmitsa"
   },
   {
     "scientific_name": "Motacilla cinerea",
     "english_name": "Grey Wagtail",
     "recordings": [],
     "family": "Motacillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "virtavästäräkki"
   },
   {
     "scientific_name": "Poecile cinctus",
@@ -7736,7 +7882,8 @@
       }
     ],
     "family": "Paridae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "lapintiainen"
   },
   {
     "scientific_name": "Picus canus",
@@ -7799,7 +7946,8 @@
       }
     ],
     "family": "Picidae",
-    "order": "Piciformes"
+    "order": "Piciformes",
+    "finnish_name": "harmaapäätikka"
   },
   {
     "scientific_name": "Anser anser",
@@ -7862,7 +8010,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "merihanhi"
   },
   {
     "scientific_name": "Coccothraustes coccothraustes",
@@ -7914,7 +8063,8 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "nokkavarpunen"
   },
   {
     "scientific_name": "Tetrastes bonasia",
@@ -7977,7 +8127,8 @@
       }
     ],
     "family": "Phasianidae",
-    "order": "Galliformes"
+    "order": "Galliformes",
+    "finnish_name": "pyy"
   },
   {
     "scientific_name": "Circus cyaneus",
@@ -7996,7 +8147,8 @@
       }
     ],
     "family": "Accipitridae",
-    "order": "Accipitriformes"
+    "order": "Accipitriformes",
+    "finnish_name": "sinisuohaukka"
   },
   {
     "scientific_name": "Corvus cornix",
@@ -8059,7 +8211,8 @@
       }
     ],
     "family": "Corvidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "Varis"
   },
   {
     "scientific_name": "Podiceps auritus",
@@ -8100,7 +8253,8 @@
       }
     ],
     "family": "Podicipedidae",
-    "order": "Podicipediformes"
+    "order": "Podicipediformes",
+    "finnish_name": "mustakurkku-uikku"
   },
   {
     "scientific_name": "Eremophila alpestris",
@@ -8130,7 +8284,8 @@
       }
     ],
     "family": "Alaudidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "tunturikiuru"
   },
   {
     "scientific_name": "Passer domesticus",
@@ -8193,14 +8348,16 @@
       }
     ],
     "family": "Passeridae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "varpunen"
   },
   {
     "scientific_name": "Phylloscopus humei",
     "english_name": "Hume's Leaf Warbler",
     "recordings": [],
     "family": "Phylloscopidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "kashmirinuunilintu"
   },
   {
     "scientific_name": "Hippolais icterina",
@@ -8263,7 +8420,8 @@
       }
     ],
     "family": "Acrocephalidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "kultarinta"
   },
   {
     "scientific_name": "Lymnocryptes minimus",
@@ -8326,7 +8484,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "jänkäkurppa"
   },
   {
     "scientific_name": "Locustella lanceolata",
@@ -8345,7 +8504,8 @@
       }
     ],
     "family": "Locustellidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "viirusirkkalintu"
   },
   {
     "scientific_name": "Calcarius lapponicus",
@@ -8408,7 +8568,8 @@
       }
     ],
     "family": "Calcariidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "lapinsirkku"
   },
   {
     "scientific_name": "Larus fuscus",
@@ -8471,7 +8632,8 @@
       }
     ],
     "family": "Laridae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "selkälokki"
   },
   {
     "scientific_name": "Acanthis cabaret",
@@ -8490,7 +8652,8 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "Ruskourpiainen"
   },
   {
     "scientific_name": "Dryobates minor",
@@ -8553,7 +8716,8 @@
       }
     ],
     "family": "Picidae",
-    "order": "Piciformes"
+    "order": "Piciformes",
+    "finnish_name": "pikkutikka"
   },
   {
     "scientific_name": "Anser erythropus",
@@ -8605,7 +8769,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "kiljuhanhi"
   },
   {
     "scientific_name": "Curruca curruca",
@@ -8668,7 +8833,8 @@
       }
     ],
     "family": "Sylviidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "hernekerttu"
   },
   {
     "scientific_name": "Emberiza pusilla",
@@ -8731,7 +8897,8 @@
       }
     ],
     "family": "Emberizidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "Pikkusirkku"
   },
   {
     "scientific_name": "Zapornia parva",
@@ -8794,7 +8961,8 @@
       }
     ],
     "family": "Rallidae",
-    "order": "Gruiformes"
+    "order": "Gruiformes",
+    "finnish_name": "pikkuhuitti"
   },
   {
     "scientific_name": "Tachybaptus ruficollis",
@@ -8813,7 +8981,8 @@
       }
     ],
     "family": "Podicipedidae",
-    "order": "Podicipediformes"
+    "order": "Podicipediformes",
+    "finnish_name": "pikku-uikku"
   },
   {
     "scientific_name": "Hydrocoloeus minutus",
@@ -8876,7 +9045,8 @@
       }
     ],
     "family": "Laridae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "pikkulokki"
   },
   {
     "scientific_name": "Charadrius dubius",
@@ -8939,7 +9109,8 @@
       }
     ],
     "family": "Charadriidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "Pikkutylli"
   },
   {
     "scientific_name": "Calidris minuta",
@@ -9002,7 +9173,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "pikkusirri"
   },
   {
     "scientific_name": "Asio otus",
@@ -9065,7 +9237,8 @@
       }
     ],
     "family": "Strigidae",
-    "order": "Strigiformes"
+    "order": "Strigiformes",
+    "finnish_name": "sarvipöllö"
   },
   {
     "scientific_name": "Clangula hyemalis",
@@ -9128,7 +9301,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "alli"
   },
   {
     "scientific_name": "Stercorarius longicaudus",
@@ -9191,7 +9365,8 @@
       }
     ],
     "family": "Stercorariidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "tunturikihu"
   },
   {
     "scientific_name": "Aegithalos caudatus",
@@ -9254,7 +9429,8 @@
       }
     ],
     "family": "Aegithalidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "pyrstötiainen"
   },
   {
     "scientific_name": "Anas platyrhynchos",
@@ -9317,7 +9493,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "sinisorsa"
   },
   {
     "scientific_name": "Tringa stagnatilis",
@@ -9336,7 +9513,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "lampiviklo"
   },
   {
     "scientific_name": "Poecile palustris",
@@ -9355,7 +9533,8 @@
       }
     ],
     "family": "Paridae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "viitatiainen"
   },
   {
     "scientific_name": "Acrocephalus palustris",
@@ -9418,7 +9597,8 @@
       }
     ],
     "family": "Acrocephalidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "luhtakerttunen"
   },
   {
     "scientific_name": "Anthus pratensis",
@@ -9481,7 +9661,8 @@
       }
     ],
     "family": "Motacillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "niittykirvinen"
   },
   {
     "scientific_name": "Falco columbarius",
@@ -9533,7 +9714,8 @@
       }
     ],
     "family": "Falconidae",
-    "order": "Falconiformes"
+    "order": "Falconiformes",
+    "finnish_name": "ampuhaukka"
   },
   {
     "scientific_name": "Turdus viscivorus",
@@ -9596,7 +9778,8 @@
       }
     ],
     "family": "Turdidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "kulorastas"
   },
   {
     "scientific_name": "Cygnus olor",
@@ -9659,7 +9842,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "kyhmyjoutsen"
   },
   {
     "scientific_name": "Accipiter gentilis",
@@ -9722,7 +9906,8 @@
       }
     ],
     "family": "Accipitridae",
-    "order": "Accipitriformes"
+    "order": "Accipitriformes",
+    "finnish_name": "Kanahaukka"
   },
   {
     "scientific_name": "Surnia ulula",
@@ -9763,7 +9948,8 @@
       }
     ],
     "family": "Strigidae",
-    "order": "Strigiformes"
+    "order": "Strigiformes",
+    "finnish_name": "hiiripöllö"
   },
   {
     "scientific_name": "Vanellus vanellus",
@@ -9826,7 +10012,8 @@
       }
     ],
     "family": "Charadriidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "töyhtöhyyppä"
   },
   {
     "scientific_name": "Anas acuta",
@@ -9889,7 +10076,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "jouhisorsa"
   },
   {
     "scientific_name": "Corvus corax",
@@ -9952,7 +10140,8 @@
       }
     ],
     "family": "Corvidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "korppi"
   },
   {
     "scientific_name": "Spatula clypeata",
@@ -10004,7 +10193,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "lapasorsa"
   },
   {
     "scientific_name": "Oenanthe oenanthe",
@@ -10067,7 +10257,8 @@
       }
     ],
     "family": "Muscicapidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "kivitasku"
   },
   {
     "scientific_name": "Cuculus optatus",
@@ -10086,7 +10277,8 @@
       }
     ],
     "family": "Cuculidae",
-    "order": "Cuculiformes"
+    "order": "Cuculiformes",
+    "finnish_name": "idänkäki"
   },
   {
     "scientific_name": "Emberiza hortulana",
@@ -10149,14 +10341,16 @@
       }
     ],
     "family": "Emberizidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "peltosirkku"
   },
   {
     "scientific_name": "Phylloscopus proregulus",
     "english_name": "Pallas's Leaf Warbler",
     "recordings": [],
     "family": "Phylloscopidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "hippiäisuunilintu"
   },
   {
     "scientific_name": "Stercorarius parasiticus",
@@ -10219,7 +10413,8 @@
       }
     ],
     "family": "Stercorariidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "merikihu"
   },
   {
     "scientific_name": "Loxia pytyopsittacus",
@@ -10282,7 +10477,8 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "isokäpylintu"
   },
   {
     "scientific_name": "Falco peregrinus",
@@ -10323,14 +10519,16 @@
       }
     ],
     "family": "Falconidae",
-    "order": "Falconiformes"
+    "order": "Falconiformes",
+    "finnish_name": "muuttohaukka"
   },
   {
     "scientific_name": "Saxicola caprata",
     "english_name": "Pied Bush Chat",
     "recordings": [],
     "family": "Muscicapidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "nokitasku"
   },
   {
     "scientific_name": "Pinicola enucleator",
@@ -10393,7 +10591,8 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "taviokuurna"
   },
   {
     "scientific_name": "Anser brachyrhynchus",
@@ -10412,7 +10611,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "lyhytnokkahanhi"
   },
   {
     "scientific_name": "Alca torda",
@@ -10442,7 +10642,8 @@
       }
     ],
     "family": "Alcidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "ruokki"
   },
   {
     "scientific_name": "Loxia curvirostra",
@@ -10505,7 +10706,8 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "pikkukäpylintu"
   },
   {
     "scientific_name": "Gallus gallus",
@@ -10535,7 +10737,8 @@
       }
     ],
     "family": "Phasianidae",
-    "order": "Galliformes"
+    "order": "Galliformes",
+    "finnish_name": "Punaviidakkokana"
   },
   {
     "scientific_name": "Calidris canutus",
@@ -10554,7 +10757,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "isosirri"
   },
   {
     "scientific_name": "Lanius collurio",
@@ -10617,7 +10821,8 @@
       }
     ],
     "family": "Laniidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "pikkulepinkäinen"
   },
   {
     "scientific_name": "Ficedula parva",
@@ -10680,7 +10885,8 @@
       }
     ],
     "family": "Muscicapidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "pikkusieppo"
   },
   {
     "scientific_name": "Branta ruficollis",
@@ -10699,7 +10905,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "punakaulahanhi"
   },
   {
     "scientific_name": "Mergus serrator",
@@ -10762,7 +10969,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "tukkakoskelo"
   },
   {
     "scientific_name": "Tarsiger cyanurus",
@@ -10825,7 +11033,8 @@
       }
     ],
     "family": "Muscicapidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "sinipyrstö"
   },
   {
     "scientific_name": "Podiceps grisegena",
@@ -10888,7 +11097,8 @@
       }
     ],
     "family": "Podicipedidae",
-    "order": "Podicipediformes"
+    "order": "Podicipediformes",
+    "finnish_name": "härkälintu"
   },
   {
     "scientific_name": "Phalaropus lobatus",
@@ -10951,7 +11161,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "vesipääsky"
   },
   {
     "scientific_name": "Gavia stellata",
@@ -11014,7 +11225,8 @@
       }
     ],
     "family": "Gaviidae",
-    "order": "Gaviiformes"
+    "order": "Gaviiformes",
+    "finnish_name": "kaakkuri"
   },
   {
     "scientific_name": "Anthus cervinus",
@@ -11077,7 +11289,8 @@
       }
     ],
     "family": "Motacillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "lapinkirvinen"
   },
   {
     "scientific_name": "Turdus iliacus",
@@ -11140,7 +11353,8 @@
       }
     ],
     "family": "Turdidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "punakylkirastas"
   },
   {
     "scientific_name": "Anthus richardi",
@@ -11159,7 +11373,8 @@
       }
     ],
     "family": "Motacillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "isokirvinen"
   },
   {
     "scientific_name": "Turdus torquatus",
@@ -11222,7 +11437,8 @@
       }
     ],
     "family": "Turdidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "sepelrastas"
   },
   {
     "scientific_name": "Locustella fluviatilis",
@@ -11285,7 +11501,8 @@
       }
     ],
     "family": "Locustellidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "viitasirkkalintu"
   },
   {
     "scientific_name": "Columba livia",
@@ -11326,7 +11543,8 @@
       }
     ],
     "family": "Columbidae",
-    "order": "Columbiformes"
+    "order": "Columbiformes",
+    "finnish_name": "kalliokyyhky / kesykyyhky"
   },
   {
     "scientific_name": "Lagopus muta",
@@ -11356,7 +11574,8 @@
       }
     ],
     "family": "Phasianidae",
-    "order": "Galliformes"
+    "order": "Galliformes",
+    "finnish_name": "kiiruna"
   },
   {
     "scientific_name": "Corvus frugilegus",
@@ -11419,7 +11638,8 @@
       }
     ],
     "family": "Corvidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "mustavaris"
   },
   {
     "scientific_name": "Psittacula krameri",
@@ -11449,7 +11669,8 @@
       }
     ],
     "family": "Psittacidae",
-    "order": "Psittaciformes"
+    "order": "Psittaciformes",
+    "finnish_name": "kauluskaija"
   },
   {
     "scientific_name": "Buteo lagopus",
@@ -11512,7 +11733,8 @@
       }
     ],
     "family": "Accipitridae",
-    "order": "Accipitriformes"
+    "order": "Accipitriformes",
+    "finnish_name": "piekana"
   },
   {
     "scientific_name": "Arenaria interpres",
@@ -11575,7 +11797,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "karikukko"
   },
   {
     "scientific_name": "Calidris pugnax",
@@ -11638,7 +11861,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "suokukko"
   },
   {
     "scientific_name": "Emberiza rustica",
@@ -11701,7 +11925,8 @@
       }
     ],
     "family": "Emberizidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "Pohjansirkku"
   },
   {
     "scientific_name": "Riparia riparia",
@@ -11753,7 +11978,8 @@
       }
     ],
     "family": "Hirundinidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "törmäpääsky"
   },
   {
     "scientific_name": "Calidris alba",
@@ -11772,7 +11998,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "pulmussirri"
   },
   {
     "scientific_name": "Locustella luscinioides",
@@ -11835,7 +12062,8 @@
       }
     ],
     "family": "Locustellidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "ruokosirkkalintu"
   },
   {
     "scientific_name": "Acrocephalus schoenobaenus",
@@ -11898,14 +12126,16 @@
       }
     ],
     "family": "Acrocephalidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "ruokokerttunen"
   },
   {
     "scientific_name": "Asio flammeus",
     "english_name": "Short-eared Owl",
     "recordings": [],
     "family": "Strigidae",
-    "order": "Strigiformes"
+    "order": "Strigiformes",
+    "finnish_name": "suopöllö"
   },
   {
     "scientific_name": "Perisoreus infaustus",
@@ -11968,7 +12198,8 @@
       }
     ],
     "family": "Corvidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "kuukkeli"
   },
   {
     "scientific_name": "Saxicola maurus",
@@ -11998,7 +12229,8 @@
       }
     ],
     "family": "Muscicapidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "sepeltasku"
   },
   {
     "scientific_name": "Mergellus albellus",
@@ -12061,7 +12293,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "uivelo"
   },
   {
     "scientific_name": "Plectrophenax nivalis",
@@ -12124,7 +12357,8 @@
       }
     ],
     "family": "Calcariidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "pulmunen"
   },
   {
     "scientific_name": "Bubo scandiacus",
@@ -12154,7 +12388,8 @@
       }
     ],
     "family": "Strigidae",
-    "order": "Strigiformes"
+    "order": "Strigiformes",
+    "finnish_name": "tunturipöllö"
   },
   {
     "scientific_name": "Turdus philomelos",
@@ -12217,7 +12452,8 @@
       }
     ],
     "family": "Turdidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "laulurastas"
   },
   {
     "scientific_name": "Sonus naturalis",
@@ -12343,7 +12579,8 @@
       }
     ],
     "family": "Rallidae",
-    "order": "Gruiformes"
+    "order": "Gruiformes",
+    "finnish_name": "luhtahuitti"
   },
   {
     "scientific_name": "Muscicapa striata",
@@ -12406,7 +12643,8 @@
       }
     ],
     "family": "Muscicapidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "harmaasieppo"
   },
   {
     "scientific_name": "Nucifraga caryocatactes",
@@ -12469,7 +12707,8 @@
       }
     ],
     "family": "Corvidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "pähkinähakki"
   },
   {
     "scientific_name": "Tringa erythropus",
@@ -12532,7 +12771,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "mustaviklo"
   },
   {
     "scientific_name": "Columba oenas",
@@ -12562,7 +12802,8 @@
       }
     ],
     "family": "Columbidae",
-    "order": "Columbiformes"
+    "order": "Columbiformes",
+    "finnish_name": "uuttukyyhky"
   },
   {
     "scientific_name": "Gallinago megala",
@@ -12603,7 +12844,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "siperiankurppa"
   },
   {
     "scientific_name": "Anser fabalis",
@@ -12666,7 +12908,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "taigametsähanhi"
   },
   {
     "scientific_name": "Strix aluco",
@@ -12729,7 +12972,8 @@
       }
     ],
     "family": "Strigidae",
-    "order": "Strigiformes"
+    "order": "Strigiformes",
+    "finnish_name": "lehtopöllö"
   },
   {
     "scientific_name": "Calidris temminckii",
@@ -12792,7 +13036,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "lapinsirri"
   },
   {
     "scientific_name": "Xenus cinereus",
@@ -12833,7 +13078,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "rantakurvi"
   },
   {
     "scientific_name": "Luscinia luscinia",
@@ -12896,7 +13142,8 @@
       }
     ],
     "family": "Muscicapidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "satakieli"
   },
   {
     "scientific_name": "Anthus trivialis",
@@ -12959,7 +13206,8 @@
       }
     ],
     "family": "Motacillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "metsäkirvinen"
   },
   {
     "scientific_name": "Aythya fuligula",
@@ -13022,7 +13270,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "tukkasotka"
   },
   {
     "scientific_name": "Anser serrirostris",
@@ -13085,7 +13334,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "tundrametsähanhi"
   },
   {
     "scientific_name": "Cygnus columbianus",
@@ -13115,7 +13365,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "pikkujoutsen"
   },
   {
     "scientific_name": "Linaria flavirostris",
@@ -13178,7 +13429,8 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "vuorihemppo"
   },
   {
     "scientific_name": "Loxia leucoptera",
@@ -13241,7 +13493,8 @@
       }
     ],
     "family": "Fringillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "kirjosiipikäpylintu"
   },
   {
     "scientific_name": "Strix uralensis",
@@ -13304,7 +13557,8 @@
       }
     ],
     "family": "Strigidae",
-    "order": "Strigiformes"
+    "order": "Strigiformes",
+    "finnish_name": "viirupöllö"
   },
   {
     "scientific_name": "Melanitta fusca",
@@ -13367,7 +13621,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "pilkkasiipi"
   },
   {
     "scientific_name": "Rallus aquaticus",
@@ -13430,7 +13685,8 @@
       }
     ],
     "family": "Rallidae",
-    "order": "Gruiformes"
+    "order": "Gruiformes",
+    "finnish_name": "luhtakana"
   },
   {
     "scientific_name": "Phylloscopus bonelli",
@@ -13493,7 +13749,8 @@
       }
     ],
     "family": "Phylloscopidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "vuoriuunilintu"
   },
   {
     "scientific_name": "Tetrao urogallus",
@@ -13556,7 +13813,8 @@
       }
     ],
     "family": "Phasianidae",
-    "order": "Galliformes"
+    "order": "Galliformes",
+    "finnish_name": "metso"
   },
   {
     "scientific_name": "Coloeus monedula",
@@ -13619,7 +13877,8 @@
       }
     ],
     "family": "Corvidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "naakka"
   },
   {
     "scientific_name": "Circus aeruginosus",
@@ -13638,7 +13897,8 @@
       }
     ],
     "family": "Accipitridae",
-    "order": "Accipitriformes"
+    "order": "Accipitriformes",
+    "finnish_name": "ruskosuohaukka"
   },
   {
     "scientific_name": "Pandion haliaetus",
@@ -13701,7 +13961,8 @@
       }
     ],
     "family": "Pandionidae",
-    "order": "Accipitriformes"
+    "order": "Accipitriformes",
+    "finnish_name": "sääksi"
   },
   {
     "scientific_name": "Motacilla flava",
@@ -13764,7 +14025,8 @@
       }
     ],
     "family": "Motacillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "keltavästäräkki"
   },
   {
     "scientific_name": "Saxicola rubetra",
@@ -13827,7 +14089,8 @@
       }
     ],
     "family": "Muscicapidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "pensastasku"
   },
   {
     "scientific_name": "Motacilla alba",
@@ -13890,7 +14153,8 @@
       }
     ],
     "family": "Motacillidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "västäräkki"
   },
   {
     "scientific_name": "Zoothera aurea",
@@ -13909,7 +14173,8 @@
       }
     ],
     "family": "Turdidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "kirjorastas"
   },
   {
     "scientific_name": "Dendrocopos leucotos",
@@ -13972,14 +14237,16 @@
       }
     ],
     "family": "Picidae",
-    "order": "Piciformes"
+    "order": "Piciformes",
+    "finnish_name": "valkoselkätikka"
   },
   {
     "scientific_name": "Haliaeetus albicilla",
     "english_name": "White-tailed Eagle",
     "recordings": [],
     "family": "Accipitridae",
-    "order": "Accipitriformes"
+    "order": "Accipitriformes",
+    "finnish_name": "merikotka"
   },
   {
     "scientific_name": "Cinclus cinclus",
@@ -14042,7 +14309,8 @@
       }
     ],
     "family": "Cinclidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "koskikara"
   },
   {
     "scientific_name": "Cygnus cygnus",
@@ -14105,7 +14373,8 @@
       }
     ],
     "family": "Anatidae",
-    "order": "Anseriformes"
+    "order": "Anseriformes",
+    "finnish_name": "laulujoutsen"
   },
   {
     "scientific_name": "Lagopus lagopus",
@@ -14168,7 +14437,8 @@
       }
     ],
     "family": "Phasianidae",
-    "order": "Galliformes"
+    "order": "Galliformes",
+    "finnish_name": "riekko"
   },
   {
     "scientific_name": "Poecile montanus",
@@ -14231,7 +14501,8 @@
       }
     ],
     "family": "Paridae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "hömötiainen"
   },
   {
     "scientific_name": "Phylloscopus trochilus",
@@ -14294,7 +14565,8 @@
       }
     ],
     "family": "Phylloscopidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "pajulintu"
   },
   {
     "scientific_name": "Gallinago delicata",
@@ -14313,7 +14585,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "amerikantaivaanvuohi"
   },
   {
     "scientific_name": "Tringa glareola",
@@ -14376,7 +14649,8 @@
       }
     ],
     "family": "Scolopacidae",
-    "order": "Charadriiformes"
+    "order": "Charadriiformes",
+    "finnish_name": "liro"
   },
   {
     "scientific_name": "Phylloscopus sibilatrix",
@@ -14439,7 +14713,8 @@
       }
     ],
     "family": null,
-    "order": null
+    "order": null,
+    "finnish_name": "sirittäjä"
   },
   {
     "scientific_name": "Lullula arborea",
@@ -14502,7 +14777,8 @@
       }
     ],
     "family": "Alaudidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "kangaskiuru"
   },
   {
     "scientific_name": "Gavia adamsii",
@@ -14521,7 +14797,8 @@
       }
     ],
     "family": "Gaviidae",
-    "order": "Gaviiformes"
+    "order": "Gaviiformes",
+    "finnish_name": "jääkuikka"
   },
   {
     "scientific_name": "Emberiza aureola",
@@ -14573,7 +14850,8 @@
       }
     ],
     "family": "Emberizidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "Kultasirkku"
   },
   {
     "scientific_name": "Phylloscopus inornatus",
@@ -14636,7 +14914,8 @@
       }
     ],
     "family": "Phylloscopidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "taigauunilintu"
   },
   {
     "scientific_name": "Emberiza citrinella",
@@ -14699,6 +14978,7 @@
       }
     ],
     "family": "Emberizidae",
-    "order": "Passeriformes"
+    "order": "Passeriformes",
+    "finnish_name": "keltasirkku"
   }
 ]
